@@ -24,4 +24,4 @@ In a checkout test, Selenium opened the cart URL but found no products or checko
 - **API testing** · REST Assured, Postman
 - **Execution and reporting** · Java, TestNG, Maven, Allure, Jira, Zephyr
 
-[Email me](mailto:mohamedhendawii007@gmail.com) · [Browse my repositories](https://github.com/mohamedhendawii?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/mohamed-hendawy-6861b3397/) · [Email me](mailto:mohamedhendawii007@gmail.com) · [Browse my repositories](https://github.com/mohamedhendawii?tab=repositories)
